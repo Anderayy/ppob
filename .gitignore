@@ -1,0 +1,11 @@
+.next
+node_modules
+.env
+.env.local
+dist
+coverage
+*.log
+.local-postgres
+tmp-responsive
+dev-server*.log
+*.zip
